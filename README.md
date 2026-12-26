@@ -7,7 +7,7 @@ Assistant personnel de notes, de rappels et d'agenda, pour Android et Windows.
 ## Installation
 
 1. **Téléphone** : télécharger `Ariane.apk` depuis la [dernière version](https://github.com/Dmosbah/Ariane/releases/latest), l'ouvrir et accepter l'installation.
-2. **PC** : télécharger `Ariane-Setup-5.1.exe` depuis la même page et le lancer.
+2. **PC** : télécharger [Ariane-Setup-5.2.exe](https://github.com/Dmosbah/Ariane/raw/installation/Ariane-Setup-5.2.exe) et le lancer.
 3. **Associer les deux** : sur le PC, afficher le QR code dans les réglages d'Ariane, puis le scanner avec Ariane sur le téléphone.
 
 Windows et Android peuvent afficher un avertissement, car l'application n'est pas distribuée par une boutique.

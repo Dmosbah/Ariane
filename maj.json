@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numero": 3,
+ "numero": 4,
  "date": "2026-12-26",
- "dit": "Choix et essai du micro sur PC, meilleure prise en compte des voix faibles",
+ "dit": "Dictée réparée, niveau du micro visible, réglages et QR code plus clairs",
  "page": {},
  "apk": {
   "code": 111,
@@ -12,9 +12,9 @@
   "taille": 156484336
  },
  "exe": {
-  "nom": "5.1",
-  "url": "https://github.com/Dmosbah/Ariane/releases/download/v7.0/Ariane-Setup-5.1.exe",
-  "sha256": "cc6a5b2fa85a327a34f2f7d0803659520a5c52fb667dd16d1b41f769f334743b",
-  "taille": 22073344
+  "nom": "5.2",
+  "url": "https://raw.githubusercontent.com/Dmosbah/Ariane/installation/Ariane-Setup-5.2.exe",
+  "sha256": "0a8dcf906cdf6207ff0815ffe8771ecc10f1a321a6cd59ebbc7fe6fbfc8af442",
+  "taille": 22076928
  }
 }
