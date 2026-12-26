@@ -1,0 +1,20 @@
+{
+ "format": 1,
+ "numero": 2,
+ "date": "2026-12-26",
+ "dit": "Page des appels avec transcription, titres courts, un seul micro, conseils à l’ouverture, documents entre appareils",
+ "page": {},
+ "apk": {
+  "code": 111,
+  "nom": "7.0",
+  "url": "https://github.com/Dmosbah/Ariane/releases/download/v7.0/Ariane.apk",
+  "sha256": "57a88eafdfbaacea1cd0de10b1276fd32a935f739fe14720ee1f9f2ffed5d80a",
+  "taille": 156484336
+ },
+ "exe": {
+  "nom": "5.0",
+  "url": "https://github.com/Dmosbah/Ariane/releases/download/v7.0/Ariane-Setup.exe",
+  "sha256": "a439047f020d8ad6b52c52543a9804aed0097c69b6876688665ab5fdfb475d43",
+  "taille": 22063104
+ }
+}
